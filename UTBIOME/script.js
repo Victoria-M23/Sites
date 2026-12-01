@@ -26,7 +26,9 @@ function showPage() {
   const target = document.querySelector(`.page[data-page="${name}"]`) ? name : "home";
 
   pages.forEach(p => (p.hidden = p.dataset.page !== target));
-  navLinks.forEach(a => a.classList.toggle("active", a.dataset.page === target));
+  // A project's own page highlights the list it belongs to (Current or Past Projects)
+  const parent = document.querySelector(`.page[data-page="${target}"]`).dataset.parent || target;
+  navLinks.forEach(a => a.classList.toggle("active", a.dataset.page === parent));
   document.body.classList.toggle("on-home", target === "home");
 
   window.scrollTo(0, 0);
