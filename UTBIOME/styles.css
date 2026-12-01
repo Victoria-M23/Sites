@@ -384,7 +384,10 @@ body:not(.on-home) .dna { opacity: 0; }
   opacity: 0.85;
   transition: opacity 0.2s, transform 0.2s;
 }
-.partner:hover img { opacity: 1; transform: scale(1.06); }
+.partner a { display: flex; align-items: center; height: 100%; border-radius: 8px; }
+.partner a:focus-visible { outline: 3px solid var(--ice); outline-offset: 6px; }
+.partner:hover img,
+.partner a:focus-visible img { opacity: 1; transform: scale(1.06); }
 
 .partner-btn {
   flex: 0 0 auto;
