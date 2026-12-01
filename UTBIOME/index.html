@@ -179,58 +179,69 @@
       </div>
     </section>
 
-    <!-- ===== CURRENT PROJECTS ===== -->
+    <!-- ===== CURRENT PROJECTS =====
+         Each card links to its own page below (#project-...). To give a card its picture,
+         put the photo in assets/projects/ and change the card's project-thumb src. -->
     <section id="page-current" class="page page-inner" data-page="current" hidden>
       <div class="inner">
         <p class="eyebrow">Current Projects</p>
         <h2>What we're building now</h2>
         <div class="card-grid">
-          <article class="card project" id="proj-comp">
+          <a class="card project" id="proj-comp" href="#project-true-north">
+            <img class="project-thumb" src="assets/projects/placeholder.svg" alt="" />
             <span class="tag">Competition</span>
             <h3>True North Biomedical Competition</h3>
             <p>A portable cardiac triage system for natural disasters</p>
-          </article>
-          <article class="card project" id="proj-research">
+          </a>
+          <a class="card project" id="proj-research" href="#project-research-paper">
+            <img class="project-thumb" src="assets/projects/placeholder.svg" alt="" />
             <span class="tag">Research</span>
             <h3>Research Paper Team</h3>
             <p>A review paper on the treatment of Alzheimer’s disease through applications of hydrogel towards restoring neural stem cell functions</p>
-          </article>
-          <article class="card project" id="proj-orthobreathe">
+          </a>
+          <a class="card project" id="proj-orthobreathe" href="#project-orthobreathe">
+            <img class="project-thumb" src="assets/projects/placeholder.svg" alt="" />
             <span class="tag">Design Team</span>
             <h3>Alinnovate: H2i OrthoBreathe Design Team</h3>
             <p>Allinovate’s OrthoBreathe is a nasal strip that alleviates symptoms of allergic rhinitis by trapping humidity in the nasal chamber to keep the mucosal lining hydrated.</p>
-          </article>
-          <article class="card project" id="proj-meg2truth">
+          </a>
+          <a class="card project" id="proj-meg2truth" href="#project-meg2truth">
+            <img class="project-thumb" src="assets/projects/placeholder.svg" alt="" />
             <span class="tag">Design Team</span>
             <h3>UTMIST x UTBIOME: MEG2Truth Design Team</h3>
             <p>An audit and intervention system to evaluate and mitigate MetaAI Brain2Qwerty V1’s reliance on KenLM for neural signal to text decoding accuracy.</p>
-          </article>
-          <article class="card project" id="proj-wearables">
+          </a>
+          <a class="card project" id="proj-wearables" href="#project-wearables">
+            <img class="project-thumb" src="assets/projects/placeholder.svg" alt="" />
             <span class="tag">Design Team</span>
             <h3>Wearabales Design Team</h3>
             <p>A wearable that reads heart and skin signals to detect stress and emotion</p>
-          </article>
-          <article class="card project" id="proj-microfluidics">
+          </a>
+          <a class="card project" id="proj-microfluidics" href="#project-microfluidics">
+            <img class="project-thumb" src="assets/projects/placeholder.svg" alt="" />
             <span class="tag">Design Team</span>
             <h3>Microfluidics Design Team @ Farcas Lab</h3>
             <p>A compact, point-of-care microfluidic diagnostic device to detect microhematuria 
             </p>
-          </article>
-          <article class="card project" id="proj-ast">
+          </a>
+          <a class="card project" id="proj-ast" href="#project-ast">
+            <img class="project-thumb" src="assets/projects/placeholder.svg" alt="" />
             <span class="tag">Project</span>
             <h3>Antimicrobial Susceptibility Testing (AST) Project </h3>
             <p>A microscope that specializes in rapid AST using dark-field microscopy and AI analysis</p>
-          </article>
-          <article class="card project" id="proj-cpr">
+          </a>
+          <a class="card project" id="proj-cpr" href="#project-cpr-feedback">
+            <img class="project-thumb" src="assets/projects/placeholder.svg" alt="" />
             <span class="tag">Design Team</span>
             <h3>SEDS Lab @ UofT: CPR Feedback Device</h3>
             <p>Real-time touch and sound feedback to help bystanders deliver CPR </p>
-          </article>
-          <article class="card project" id="proj-eeg">
+          </a>
+          <a class="card project" id="proj-eeg" href="#project-eeg-elbow">
+            <img class="project-thumb" src="assets/projects/placeholder.svg" alt="" />
             <span class="tag">Design Team</span>
             <h3>UofT NeuroTech × UTBIOME: EEG Elbow Design Team</h3>
             <p>A brain-controlled elbow brace: Translates EEG signals during executed movement attempts into arm brace movement.</p>
-          </article>
+          </a>
         </div>
       </div>
     </section>
@@ -241,19 +252,85 @@
         <p class="eyebrow">Past Projects</p>
         <h2>What we've built since 2018</h2>
         <div class="card-grid">
-          <article class="card project"><span class="tag">2024 – 2025 · Farcas Lab, St. Michael's Hospital</span><h3>Controlled Scope-Irrigation Tube</h3><p>A controlled irrigation system with a sand-filtering unit and surgical control box for removing small kidney stones.</p></article>
-          <article class="card project"><span class="tag">2022 – 2025 · Anahana Wellness</span><h3>Breathing Biofeedback</h3><p>A wearable breathing-monitoring patch with biofeedback and data analysis for detecting COPD from HexoSkin sensor data.</p></article>
-          <article class="card project"><span class="tag">2022 – 2024 · Farcas Lab, St. Michael's Hospital</span><h3>IrriGREAT</h3><p>An automated bag-switching controller and flow-adjusting system for continuous bladder irrigation.</p></article>
-          <article class="card project"><span class="tag">2021 – 2023 · St. George Physiotherapy Clinic</span><h3>Back Health Monitoring &amp; Rehabilitation</h3><p>A back-injury monitoring system using textile-integrated sensors to support rehabilitation exercises.</p></article>
-          <article class="card project"><span class="tag">2021 – 2022</span><h3>Synthetic Data Generation</h3><p>Synthetic datasets for biomedical research and computational modelling.</p></article>
-          <article class="card project"><span class="tag">2021 – 2022</span><h3>Ventilator Design</h3><p>Respiratory support devices for critical care needs during the COVID-19 pandemic.</p></article>
-          <article class="card project"><span class="tag">2020 – 2021</span><h3>AI Fall Detection</h3><p>Machine learning classifiers that detect falls in seniors with high accuracy.</p></article>
-          <article class="card project"><span class="tag">2020 – 2021</span><h3>Cystic Fibrosis Symptom Alleviation</h3><p>A low-cost, automated airway-clearing device that loosens mucus for cystic fibrosis patients.</p></article>
-          <article class="card project"><span class="tag">2019 – 2020 · Tetra Society</span><h3>Accessible Wheelchair Attachments</h3><p>A wheelchair attachment with a locking pivot and forearm cradle that helps users with arm movement.</p></article>
-          <article class="card project"><span class="tag">2018 – 2020</span><h3>Prosthetic Leg</h3><p>A low-cost, modular above-knee prosthetic focused on joint mechanics, for users in developing countries.</p></article>
-          <article class="card project"><span class="tag">2018 – 2020</span><h3>Stroke Rehabilitation Device</h3><p>Rehabilitation devices that support recovery after a stroke.</p></article>
+          <a class="card project" id="past-scope-irrigation" href="#project-scope-irrigation"><img class="project-thumb" src="assets/projects/placeholder.svg" alt="" /><span class="tag">2024 – 2025 · Farcas Lab, St. Michael's Hospital</span><h3>Controlled Scope-Irrigation Tube</h3><p>A controlled irrigation system with a sand-filtering unit and surgical control box for removing small kidney stones.</p></a>
+          <a class="card project" id="past-breathing-biofeedback" href="#project-breathing-biofeedback"><img class="project-thumb" src="assets/projects/placeholder.svg" alt="" /><span class="tag">2022 – 2025 · Anahana Wellness</span><h3>Breathing Biofeedback</h3><p>A wearable breathing-monitoring patch with biofeedback and data analysis for detecting COPD from HexoSkin sensor data.</p></a>
+          <a class="card project" id="past-irrigreat" href="#project-irrigreat"><img class="project-thumb" src="assets/projects/placeholder.svg" alt="" /><span class="tag">2022 – 2024 · Farcas Lab, St. Michael's Hospital</span><h3>IrriGREAT</h3><p>An automated bag-switching controller and flow-adjusting system for continuous bladder irrigation.</p></a>
+          <a class="card project" id="past-back-health" href="#project-back-health"><img class="project-thumb" src="assets/projects/placeholder.svg" alt="" /><span class="tag">2021 – 2023 · St. George Physiotherapy Clinic</span><h3>Back Health Monitoring &amp; Rehabilitation</h3><p>A back-injury monitoring system using textile-integrated sensors to support rehabilitation exercises.</p></a>
+          <a class="card project" id="past-synthetic-data" href="#project-synthetic-data"><img class="project-thumb" src="assets/projects/placeholder.svg" alt="" /><span class="tag">2021 – 2022</span><h3>Synthetic Data Generation</h3><p>Synthetic datasets for biomedical research and computational modelling.</p></a>
+          <a class="card project" id="past-ventilator" href="#project-ventilator"><img class="project-thumb" src="assets/projects/placeholder.svg" alt="" /><span class="tag">2021 – 2022</span><h3>Ventilator Design</h3><p>Respiratory support devices for critical care needs during the COVID-19 pandemic.</p></a>
+          <a class="card project" id="past-fall-detection" href="#project-fall-detection"><img class="project-thumb" src="assets/projects/placeholder.svg" alt="" /><span class="tag">2020 – 2021</span><h3>AI Fall Detection</h3><p>Machine learning classifiers that detect falls in seniors with high accuracy.</p></a>
+          <a class="card project" id="past-cystic-fibrosis" href="#project-cystic-fibrosis"><img class="project-thumb" src="assets/projects/placeholder.svg" alt="" /><span class="tag">2020 – 2021</span><h3>Cystic Fibrosis Symptom Alleviation</h3><p>A low-cost, automated airway-clearing device that loosens mucus for cystic fibrosis patients.</p></a>
+          <a class="card project" id="past-wheelchair" href="#project-wheelchair"><img class="project-thumb" src="assets/projects/placeholder.svg" alt="" /><span class="tag">2019 – 2020 · Tetra Society</span><h3>Accessible Wheelchair Attachments</h3><p>A wheelchair attachment with a locking pivot and forearm cradle that helps users with arm movement.</p></a>
+          <a class="card project" id="past-prosthetic-leg" href="#project-prosthetic-leg"><img class="project-thumb" src="assets/projects/placeholder.svg" alt="" /><span class="tag">2018 – 2020</span><h3>Prosthetic Leg</h3><p>A low-cost, modular above-knee prosthetic focused on joint mechanics, for users in developing countries.</p></a>
+          <a class="card project" id="past-stroke-rehab" href="#project-stroke-rehab"><img class="project-thumb" src="assets/projects/placeholder.svg" alt="" /><span class="tag">2018 – 2020</span><h3>Stroke Rehabilitation Device</h3><p>Rehabilitation devices that support recovery after a stroke.</p></a>
         </div>
       </div>
+    </section>
+
+    <!-- ===== PROJECT DETAIL PAGES =====
+         One blank page per project, opened by clicking its card. Same header and footer as the rest of the site.
+         To fill one in, put the content inside its <div class="inner"></div>. -->
+    <!-- Current projects -->
+    <section id="page-project-true-north" class="page page-inner project-page" data-page="project-true-north" data-parent="current" hidden>
+      <div class="inner"></div>
+    </section>
+    <section id="page-project-research-paper" class="page page-inner project-page" data-page="project-research-paper" data-parent="current" hidden>
+      <div class="inner"></div>
+    </section>
+    <section id="page-project-orthobreathe" class="page page-inner project-page" data-page="project-orthobreathe" data-parent="current" hidden>
+      <div class="inner"></div>
+    </section>
+    <section id="page-project-meg2truth" class="page page-inner project-page" data-page="project-meg2truth" data-parent="current" hidden>
+      <div class="inner"></div>
+    </section>
+    <section id="page-project-wearables" class="page page-inner project-page" data-page="project-wearables" data-parent="current" hidden>
+      <div class="inner"></div>
+    </section>
+    <section id="page-project-microfluidics" class="page page-inner project-page" data-page="project-microfluidics" data-parent="current" hidden>
+      <div class="inner"></div>
+    </section>
+    <section id="page-project-ast" class="page page-inner project-page" data-page="project-ast" data-parent="current" hidden>
+      <div class="inner"></div>
+    </section>
+    <section id="page-project-cpr-feedback" class="page page-inner project-page" data-page="project-cpr-feedback" data-parent="current" hidden>
+      <div class="inner"></div>
+    </section>
+    <section id="page-project-eeg-elbow" class="page page-inner project-page" data-page="project-eeg-elbow" data-parent="current" hidden>
+      <div class="inner"></div>
+    </section>
+    <!-- Past projects -->
+    <section id="page-project-scope-irrigation" class="page page-inner project-page" data-page="project-scope-irrigation" data-parent="past" hidden>
+      <div class="inner"></div>
+    </section>
+    <section id="page-project-breathing-biofeedback" class="page page-inner project-page" data-page="project-breathing-biofeedback" data-parent="past" hidden>
+      <div class="inner"></div>
+    </section>
+    <section id="page-project-irrigreat" class="page page-inner project-page" data-page="project-irrigreat" data-parent="past" hidden>
+      <div class="inner"></div>
+    </section>
+    <section id="page-project-back-health" class="page page-inner project-page" data-page="project-back-health" data-parent="past" hidden>
+      <div class="inner"></div>
+    </section>
+    <section id="page-project-synthetic-data" class="page page-inner project-page" data-page="project-synthetic-data" data-parent="past" hidden>
+      <div class="inner"></div>
+    </section>
+    <section id="page-project-ventilator" class="page page-inner project-page" data-page="project-ventilator" data-parent="past" hidden>
+      <div class="inner"></div>
+    </section>
+    <section id="page-project-fall-detection" class="page page-inner project-page" data-page="project-fall-detection" data-parent="past" hidden>
+      <div class="inner"></div>
+    </section>
+    <section id="page-project-cystic-fibrosis" class="page page-inner project-page" data-page="project-cystic-fibrosis" data-parent="past" hidden>
+      <div class="inner"></div>
+    </section>
+    <section id="page-project-wheelchair" class="page page-inner project-page" data-page="project-wheelchair" data-parent="past" hidden>
+      <div class="inner"></div>
+    </section>
+    <section id="page-project-prosthetic-leg" class="page page-inner project-page" data-page="project-prosthetic-leg" data-parent="past" hidden>
+      <div class="inner"></div>
+    </section>
+    <section id="page-project-stroke-rehab" class="page page-inner project-page" data-page="project-stroke-rehab" data-parent="past" hidden>
+      <div class="inner"></div>
     </section>
 
     <!-- ===== CONNECT WITH US ===== -->
