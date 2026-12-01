@@ -499,6 +499,24 @@ body:not(.on-home) .dna { opacity: 0; }
 }
 .person h5 { color: var(--ink); font-size: 0.98rem; font-weight: 600; margin-bottom: 0.2rem; }
 
+/* Project cards are links to each project's own page */
+a.card {
+  display: block;
+  text-decoration: none;
+  overflow: hidden;   /* keeps the picture inside the rounded corners */
+}
+a.card:focus-visible { outline: 3px solid var(--ice); outline-offset: 3px; }
+.project-thumb {
+  display: block;
+  width: calc(100% + 48px);          /* run edge to edge, past the card's 24px padding */
+  margin: -24px -24px 18px;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  background: #d7e3f6;
+  transition: transform 0.3s;
+}
+a.card:hover .project-thumb { transform: scale(1.04); }
+
 .tag {
   display: inline-block;
   font-size: 0.75rem;
@@ -519,8 +537,13 @@ body:not(.on-home) .dna { opacity: 0; }
   border: 1px solid rgba(255, 255, 255, 0.18);
   border-radius: 12px;
 }
-.contact-list span { min-width: 90px; font-weight: 600; }
-.contact-list a { text-decoration: none; font-weight: 500; }
+.contact-list span { flex: 0 0 110px; font-weight: 600; }
+.contact-list a {
+  min-width: 0;                /* lets a long email shrink and wrap instead of spilling out of the box */
+  overflow-wrap: anywhere;
+  text-decoration: none;
+  font-weight: 500;
+}
 .contact-list a:hover { text-decoration: underline; }
 
 /* ===== About Us mural ===== */
@@ -612,6 +635,10 @@ body:not(.on-home) .dna { opacity: 0; }
   .site-nav a.nav-cta { margin: 12px 24px; text-align: center; }
 
   .logo span { display: inline; font-size: 1.1rem; }
+
+  /* Contact boxes: label on top, link underneath, so nothing runs off the edge */
+  .contact-list li { flex-direction: column; gap: 2px; padding: 14px 18px; }
+  .contact-list span { flex-basis: auto; }
 
   .atom { width: 100%; }
   .electron { width: 19%; font-size: 2.1cqi; }
